@@ -1,0 +1,17 @@
+[
+{
+  "modid": "chihocraft_write_on_road",
+  "name": "ChihoCraft Write On Road",
+  "description": "Editable text markings for roads.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["7icence1Z"],
+  "credits": "7icence1Z",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
+

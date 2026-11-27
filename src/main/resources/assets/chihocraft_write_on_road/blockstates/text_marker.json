@@ -1,0 +1,6 @@
+{
+  "forge_marker": 1,
+  "defaults": { "model": "chihocraft_write_on_road:text_marker_model" },
+  "variants": { "facing": { "north": {}, "south": {"y":180}, "west": {"y":270}, "east": {"y":90} } }
+}
+
