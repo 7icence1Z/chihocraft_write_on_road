@@ -11,7 +11,7 @@
   "credits": "7icence1Z",
   "logoFile": "",
   "screenshots": [],
-  "dependencies": [{"modId":"chihocraftcustomized","mandatory":true,"versionRange":"[11.0,12.0)","ordering":"AFTER","side":"BOTH"}]
+  "dependencies": ["chihocraftcustomized"]
 }
 ]
 
