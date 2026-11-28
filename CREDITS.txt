@@ -1,4 +1,14 @@
-Minecraft Forge: Credits/Thank You
+ChihoCraft Write On Road Credits
+=================================
+
+项目作者
+--------
+- 7icence1Z：Mod 设计、实现、资源整合与维护。
+
+本 Mod 使用 Minecraft Forge 1.12.2、ForgeGradle 和 MCP 开发环境，并依赖 ChihoCraft Customized 提供道路相关创造标签。
+
+Forge / FML / MCP 致谢
+----------------------Minecraft Forge: Credits/Thank You
 
 Forge is a set of tools and modifications to the Minecraft base game code to assist 
 mod developers in creating new and exciting content. It has been in development for 
@@ -62,4 +72,5 @@ with credit to it's authors.
 
 Forge Mod Loader downloads components from the Minecraft Coder Pack
 (http://mcp.ocean-labs.de/index.php/Main_Page) with kind permission from the MCP team.
+
 

@@ -4,7 +4,7 @@ buildscript {
 }
 apply plugin: 'net.minecraftforge.gradle.forge'
 
-version = "1.0.0"
+version = "1.0.1"
 group = "com.chihocraft.writeonroad"
 archivesBaseName = "ChihoCraft_Write_On_Road"
 sourceCompatibility = targetCompatibility = '1.8'
@@ -17,6 +17,7 @@ processResources {
     from(sourceSets.main.resources.srcDirs) { include 'mcmod.info'; expand 'version':project.version, 'mcversion':project.minecraft.version }
     from(sourceSets.main.resources.srcDirs) { exclude 'mcmod.info' }
 }
+
 
 
 

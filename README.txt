@@ -1,62 +1,35 @@
--------------------------------------------
-Source installation information for modders
--------------------------------------------
-This code follows the Minecraft Forge installation methodology. It will apply
-some small patches to the vanilla MCP source code, giving you and it access 
-to some of the data and functions you need to build a successful mod.
+ChihoCraft Write On Road 1.0.1
+================================
 
-Note also that the patches are built against "unrenamed" MCP source code (aka
-srgnames) - this means that you will not be able to read them directly against
-normal code.
+这是一个 Minecraft Forge 1.12.2 道路文字标识 Mod。
 
-Source pack installation information:
+项目标识
+--------
+Mod 名称：ChihoCraft Write On Road
+Mod ID：chihocraft_write_on_road
+Minecraft：1.12.2
+Forge：14.23.5.2768
+作者：7icence1Z
+依赖：ChihoCraft Customized
 
-Standalone source installation
-==============================
+快速使用
+--------
+在 ChihoCraft Customized 的“道路(其他)”创造标签中取得“道路文字工具”，放置后右键编辑。
 
-See the Forge Documentation online for more detailed instructions:
-http://mcforge.readthedocs.io/en/latest/gettingstarted/
+编辑界面支持多行文字、RGB 颜色、字号、透明度、三种对齐方式、XYZ 偏移、XYZ 缩放、平面旋转（度）、MC 默认字体、黑体、Alte DIN 1451、Terminus、Sarasa Gothic CL/HC/J 和加粗。
+设置保存到方块 NBT，并通过网络同步。文字按方块上方世界光照渲染，不使用强制全亮度或发光效果。
 
-Step 1: Open your command-line and browse to the folder where you extracted the zip file.
+构建
+----
+需要 JDK 8：
 
-Step 2: Once you have a command window up in the folder that the downloaded material was placed, type:
+$env:JAVA_HOME = "C:\Program Files\Eclipse Adoptium\jdk-8.0.482.8-hotspot"
+.\gradlew.bat clean build --no-daemon
 
-Windows: "gradlew setupDecompWorkspace"
-Linux/Mac OS: "./gradlew setupDecompWorkspace"
+产物：build/libs/ChihoCraft_Write_On_Road-1.0.1.jar
+部署位置：D:\Minecraft\chiho\chihocraft client 502\.minecraft\mods
 
-Step 3: After all that finished, you're left with a choice.
-For eclipse, run "gradlew eclipse" (./gradlew eclipse if you are on Mac/Linux)
+限制
+----
+文字最多 256 个字符；字号范围为 0.5–15；透明度范围为 0%–100%；旋转范围为 -360–360 度。字体许可说明见 THIRD_PARTY_NOTICES.md。
 
-If you prefer to use IntelliJ, steps are a little different.
-1. Open IDEA, and import project.
-2. Select your build.gradle file and have it import.
-3. Once it's finished you must close IntelliJ and run the following command:
-
-"gradlew genIntellijRuns" (./gradlew genIntellijRuns if you are on Mac/Linux)
-
-Step 4: The final step is to open Eclipse and switch your workspace to /eclipse/ (if you use IDEA, it should automatically start on your project)
-
-If at any point you are missing libraries in your IDE, or you've run into problems you can run "gradlew --refresh-dependencies" to refresh the local cache. "gradlew clean" to reset everything {this does not affect your code} and then start the processs again.
-
-Should it still not work, 
-Refer to #ForgeGradle on EsperNet for more information about the gradle environment.
-
-Tip:
-If you do not care about seeing Minecraft's source code you can replace "setupDecompWorkspace" with one of the following:
-"setupDevWorkspace": Will patch, deobfuscate, and gather required assets to run minecraft, but will not generate human readable source code.
-"setupCIWorkspace": Same as Dev but will not download any assets. This is useful in build servers as it is the fastest because it does the least work.
-
-Tip:
-When using Decomp workspace, the Minecraft source code is NOT added to your workspace in a editable way. Minecraft is treated like a normal Library. Sources are there for documentation and research purposes and usually can be accessed under the 'referenced libraries' section of your IDE.
-
-Forge source installation
-=========================
-MinecraftForge ships with this code and installs it as part of the forge
-installation process, no further action is required on your part.
-
-LexManos' Install Video
-=======================
-https://www.youtube.com/watch?v=8VEdtQLuLO0&feature=youtu.be
-
-For more details update more often refer to the Forge Forums:
-http://www.minecraftforge.net/forum/index.php/topic,14048.0.html
