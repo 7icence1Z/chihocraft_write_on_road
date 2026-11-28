@@ -1,3 +1,4 @@
-item.chihocraft_write_on_road.text_marker.name=Road Text Marker Tool
+item.chihocraft_write_on_road.text_marker.name=Road Text Tool
+item.chihocraft_write_on_road.text_marker_item.name=Road Text Tool
 block.chihocraft_write_on_road.text_marker.name=Road Text Marker
-
+tile.chihocraft_write_on_road.text_marker.name=Road Text Tool

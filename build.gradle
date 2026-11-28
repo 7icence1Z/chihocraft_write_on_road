@@ -10,12 +10,15 @@ archivesBaseName = "ChihoCraft_Write_On_Road"
 sourceCompatibility = targetCompatibility = '1.8'
 compileJava { sourceCompatibility = targetCompatibility = '1.8'; options.encoding = 'UTF-8' }
 minecraft { version = "1.12.2-14.23.5.2768"; runDir = "run"; mappings = "snapshot_20171003" }
+dependencies { compile files("../chihocraft_customized_mods/workspace/mod_edit/mod/chihocraftcustomized-11.0.jar") }
 processResources {
     inputs.property "version", project.version
     inputs.property "mcversion", project.minecraft.version
     from(sourceSets.main.resources.srcDirs) { include 'mcmod.info'; expand 'version':project.version, 'mcversion':project.minecraft.version }
     from(sourceSets.main.resources.srcDirs) { exclude 'mcmod.info' }
 }
+
+
 
 
 

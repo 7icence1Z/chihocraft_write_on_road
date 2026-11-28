@@ -1,2 +1,1 @@
-{"parent":"chihocraft_write_on_road:block/text_marker_model"}
-
+{"parent":"item/generated","textures":{"layer0":"chihocraft_write_on_road:items/text_marker"}}
