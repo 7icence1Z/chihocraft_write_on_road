@@ -2,7 +2,7 @@
 {
   "modid": "chihocraft_write_on_road",
   "name": "ChihoCraft Write On Road",
-  "description": "Editable text markings for roads.",
+  "description": "Editable road text rendered as cached block textures, with settings saved in the world.",
   "version": "${version}",
   "mcversion": "${mcversion}",
   "url": "",

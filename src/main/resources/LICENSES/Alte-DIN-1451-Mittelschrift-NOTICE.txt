@@ -19,4 +19,4 @@ Official text: https://openfontlicense.org/documents/OFL.md
 
 No Reserved Font Name declaration was supplied in the downloaded archive
 or embedded metadata; no additional reserved names are asserted here.
-The project MIT licence does not replace the font's OFL terms.
+The Mod's licence does not replace the font's OFL terms.

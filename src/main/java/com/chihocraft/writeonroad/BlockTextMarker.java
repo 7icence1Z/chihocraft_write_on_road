@@ -21,7 +21,7 @@ import com.chihocraft.chihocraftcustomized.ChihoCraftCustomized;
 import net.minecraft.world.IBlockAccess;
 public class BlockTextMarker extends BlockContainer {
  public static final PropertyDirection FACING = BlockHorizontal.FACING;
- public BlockTextMarker() { super(Material.WOOD); setRegistryName(ChihoCraftWriteOnRoadMod.MODID,"text_marker"); setUnlocalizedName(ChihoCraftWriteOnRoadMod.MODID+".text_marker"); setCreativeTab(ChihoCraftCustomized.ROADOTHERS_TAB); setHardness(0.5F); setLightOpacity(0); }
+ public BlockTextMarker() { super(Material.WOOD); setRegistryName(ChihoCraftWriteOnRoadMod.MODID,"text_marker"); setUnlocalizedName(ChihoCraftWriteOnRoadMod.MODID+".text_marker"); setCreativeTab(ChihoCraftCustomized.ROADOTHERS_TAB); setHardness(0.5F); setLightOpacity(0); setLightLevel(0); }
  @Override public TileEntity createNewTileEntity(World w,int meta) { return new TileEntityTextMarker(); }
  @Override public IBlockState getStateFromMeta(int meta) { return getDefaultState().withProperty(FACING, EnumFacing.getHorizontal(meta & 3)); }
  @Override public int getMetaFromState(IBlockState s) { return s.getValue(FACING).getHorizontalIndex(); }

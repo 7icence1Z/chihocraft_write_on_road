@@ -5,10 +5,22 @@ ChihoCraft Write On Road Credits
 --------
 - 7icence1Z：Mod 设计、实现、资源整合与维护。
 
-本 Mod 使用 Minecraft Forge 1.12.2、ForgeGradle 和 MCP 开发环境，并依赖 ChihoCraft Customized 提供道路相关创造标签。
+开发环境与依赖
+--------------
+- Minecraft Forge / Forge Mod Loader：方块注册、客户端与服务端生命周期、网络同步。
+- ForgeGradle / MCP：Minecraft 1.12.2 开发、映射和构建环境。
+- ChihoCraft Customized：提供“道路(其他)”创造标签，作为本 Mod 的运行依赖。
+
+字体资源
+--------
+MC字体读取当前游戏资源中的字库；黑体、Alte DIN 1451、Terminus、Sarasa Gothic CL/HC/J 随 Mod 提供。
+字体作者、实际文件路径及许可说明见 THIRD_PARTY_NOTICES.md，相关许可原文位于 src/main/resources/LICENSES/。
 
 Forge / FML / MCP 致谢
-----------------------Minecraft Forge: Credits/Thank You
+----------------------
+以下保留开发环境附带的上游致谢原文。
+
+Minecraft Forge: Credits/Thank You
 
 Forge is a set of tools and modifications to the Minecraft base game code to assist 
 mod developers in creating new and exciting content. It has been in development for 
@@ -72,5 +84,3 @@ with credit to it's authors.
 
 Forge Mod Loader downloads components from the Minecraft Coder Pack
 (http://mcp.ocean-labs.de/index.php/Main_Page) with kind permission from the MCP team.
-
-

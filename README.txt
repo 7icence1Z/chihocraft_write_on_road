@@ -1,35 +1,44 @@
-ChihoCraft Write On Road 1.0.1
+ChihoCraft Write On Road 1.0.2
 ================================
 
-这是一个 Minecraft Forge 1.12.2 道路文字标识 Mod。
+Minecraft Forge 1.12.2 道路文字标识 Mod。
+放置道路文字工具后，可编辑文字并以贴图形式显示在道路上。
 
 项目标识
 --------
-Mod 名称：ChihoCraft Write On Road
 Mod ID：chihocraft_write_on_road
-Minecraft：1.12.2
-Forge：14.23.5.2768
 作者：7icence1Z
 依赖：ChihoCraft Customized
 
-快速使用
---------
-在 ChihoCraft Customized 的“道路(其他)”创造标签中取得“道路文字工具”，放置后右键编辑。
+使用
+----
+在“道路(其他)”创造标签中取得“道路文字工具”，放置后右键编辑，点击“应用并关闭”保存。
 
-编辑界面支持多行文字、RGB 颜色、字号、透明度、三种对齐方式、XYZ 偏移、XYZ 缩放、平面旋转（度）、MC 默认字体、黑体、Alte DIN 1451、Terminus、Sarasa Gothic CL/HC/J 和加粗。
-设置保存到方块 NBT，并通过网络同步。文字按方块上方世界光照渲染，不使用强制全亮度或发光效果。
+- 多行文字，最多 256 个字符，支持回车换行和滚动查看。
+- RGB 十六进制颜色、字号、透明度、加粗。
+- 左对齐、居中、右对齐。
+- XYZ 偏移、缩放及平面旋转。
+- MC字体、黑体、Alte DIN 1451、Terminus、Sarasa Gothic CL/HC/J。
+
+文字以缓存贴图和方块模型绘制，随环境光照变化，无自发光。
+所在区块加载时保持渲染，越过方块中心不会消失；设置随世界存档保存。
+
+安装
+----
+客户端和服务端安装相同版本的本 Mod 及 ChihoCraft Customized。
+退出游戏或停服后，用 ChihoCraft_Write_On_Road-1.0.2.jar 替换 mods 中的旧版文件。
 
 构建
 ----
-需要 JDK 8：
+使用 JDK 8，构建环境为 Forge 14.23.5.2768。本地依赖文件：
+../chihocraft_customized_mods/workspace/mod_edit/mod/chihocraftcustomized-11.0.jar
 
+在项目目录中执行：
 $env:JAVA_HOME = "C:\Program Files\Eclipse Adoptium\jdk-8.0.482.8-hotspot"
-.\gradlew.bat clean build --no-daemon
+.\gradlew.bat build --no-daemon
 
-产物：build/libs/ChihoCraft_Write_On_Road-1.0.1.jar
-部署位置：D:\Minecraft\chiho\chihocraft client 502\.minecraft\mods
+产物：build/libs/ChihoCraft_Write_On_Road-1.0.2.jar
 
-限制
+文档
 ----
-文字最多 256 个字符；字号范围为 0.5–15；透明度范围为 0%–100%；旋转范围为 -360–360 度。字体许可说明见 THIRD_PARTY_NOTICES.md。
-
+版本记录见 CHANGELOG.md，项目致谢见 CREDITS.txt，字体与第三方许可说明见 THIRD_PARTY_NOTICES.md。
